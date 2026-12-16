@@ -1,10 +1,10 @@
 {
   "oracle": {
     "date": "2026-12-16",
-    "roll": 14,
-    "title": "Lanterns of OpenTelemetry",
-    "narrative": "Spans and traces lined up like constellations above the spire and exposed a hidden retry storm in seconds.",
-    "effect": "Clear traces turn guesswork into craft."
+    "roll": 13,
+    "title": "Respite of the in-place resize",
+    "narrative": "A strained pod took on extra memory mid-battle and never dropped an active connection.",
+    "effect": "In-place resizing spares the realm unnecessary restarts."
   },
   "raid": {
     "encounter_number": 1,
@@ -23,7 +23,6 @@
       "summary": "Opened the raid with a Go goroutine volley.",
       "date": "2026-12-16"
     },
-    "recent_strikes": {},
     "slayers": []
   },
   "ledger": [
