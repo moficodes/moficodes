@@ -1,10 +1,10 @@
 {
   "oracle": {
     "date": "2026-12-16",
-    "roll": 18,
-    "title": "Astral Suspension of the Idle Swarm",
-    "narrative": "Forty dormant agents folded their memory into crystal snapshots via Agent Substrate, returning vast CPU to the pool.",
-    "effect": "Omen: Sleep lightly; awaken in under half a second when summoned."
+    "roll": 14,
+    "title": "Lanterns of the Open Telemetry",
+    "narrative": "Every span and trace aligned like constellations above the Gothic spire, pinpointing a subtle retry storm in seconds.",
+    "effect": "Omen: Clarity of sight turns guesswork into craft."
   },
   "raid": {
     "encounter_number": 1,
@@ -23,7 +23,6 @@
       "summary": "Opened the raid with a crisp Go goroutine volley",
       "date": "2026-12-16"
     },
-    "recent_strikes": {},
     "slayers": []
   },
   "ledger": [
