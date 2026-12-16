@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" width="900" height="280" role="img" aria-label="Mofi Rahman — Developer Relations Engineer at Google">
+  <defs>
+    <linearGradient id="bg-dark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0D1017"/>
+      <stop offset="100%" stop-color="#171322"/>
+    </linearGradient>
+    <radialGradient id="halo-dark" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.22"/>
+      <stop offset="65%" stop-color="#43A897" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0D1017" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold-grad-dark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F2D272"/>
+      <stop offset="50%" stop-color="#D4AF37"/>
+      <stop offset="100%" stop-color="#7A6427"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Backdrop -->
+  <rect x="2" y="2" width="896" height="276" rx="10" fill="url(#bg-dark)"/>
+
+  <!-- Subtle Gothic Cathedral Tracery Background -->
+  <g opacity="0.12" fill="none" stroke="#7A6427" stroke-width="1">
+    <path d="M 30 264 L 30 70 Q 145 14 260 70 L 260 264"/>
+    <path d="M 48 264 L 48 84 Q 145 34 242 84 L 242 264"/>
+    <path d="M 852 264 L 852 90 Q 775 40 698 90 L 698 264"/>
+  </g>
+
+  <!-- Outer Double Gothic Border -->
+  <rect x="10" y="10" width="880" height="260" rx="8" fill="none" stroke="#D4AF37" stroke-width="1.6" opacity="0.88"/>
+  <rect x="17" y="17" width="866" height="246" rx="5" fill="none" stroke="#7A6427" stroke-width="0.9" opacity="0.55"/>
+
+  <!-- Gothic Corner Filigree & Animated Starlight -->
+  <g fill="none" stroke="#D4AF37" stroke-width="1.4">
+    <path d="M 17 44 L 17 17 L 44 17 M 25 36 Q 25 25 36 25"/>
+    <path d="M 856 17 L 883 17 L 883 44 M 864 25 Q 875 25 875 36"/>
+    <path d="M 17 236 L 17 263 L 44 263 M 25 244 Q 25 255 36 255"/>
+    <path d="M 856 263 L 883 263 L 883 236 M 864 255 Q 875 255 875 244"/>
+  </g>
+  <g fill="#F2D272">
+    <polygon points="27,27 30,23 33,27 30,31">
+      <animate attributeName="opacity" values="0.35;1;0.35" dur="4.2s" repeatCount="indefinite"/>
+    </polygon>
+    <polygon points="867,27 870,23 873,27 870,31">
+      <animate attributeName="opacity" values="1;0.35;1" dur="4.2s" repeatCount="indefinite"/>
+    </polygon>
+    <polygon points="27,253 30,249 33,253 30,257">
+      <animate attributeName="opacity" values="0.9;0.3;0.9" dur="5s" repeatCount="indefinite"/>
+    </polygon>
+    <polygon points="867,253 870,249 873,253 870,257">
+      <animate attributeName="opacity" values="0.3;0.9;0.3" dur="5s" repeatCount="indefinite"/>
+    </polygon>
+  </g>
+
+  <!-- Arcane Astrolabe Aura -->
+  <circle cx="145" cy="140" r="118" fill="url(#halo-dark)"/>
+
+  <!-- Rotating Outer Brass Astrolabe Ring -->
+  <g>
+    <animateTransform attributeName="transform" type="rotate" from="0 145 140" to="360 145 140" dur="90s" repeatCount="indefinite"/>
+    <circle cx="145" cy="140" r="104" fill="none" stroke="#D4AF37" stroke-width="1.4" opacity="0.85"/>
+    <circle cx="145" cy="140" r="92" fill="none" stroke="#7A6427" stroke-width="0.9" stroke-dasharray="4 5" opacity="0.65"/>
+    <line x1="235.00" y1="140.00" x2="249.00" y2="140.00" stroke="#D4AF37" stroke-width="2" opacity="0.85"/><line x1="237.73" y1="164.85" x2="245.46" y2="166.92" stroke="#D4AF37" stroke-width="1" opacity="0.85"/><line x1="228.14" y1="188.00" x2="235.07" y2="192.00" stroke="#D4AF37" stroke-width="1" opacity="0.85"/><line x1="208.64" y1="203.64" x2="218.54" y2="213.54" stroke="#D4AF37" stroke-width="1" opacity="0.85"/><line x1="193.00" y1="223.14" x2="197.00" y2="230.07" stroke="#D4AF37" stroke-width="1" opacity="0.85"/><line x1="169.85" y1="232.73" x2="171.92" y2="240.46" stroke="#D4AF37" stroke-width="1" opacity="0.85"/><line x1="145.00" y1="230.00" x2="145.00" y2="244.00" stroke="#D4AF37" stroke-width="2" opacity="0.85"/><line x1="120.15" y1="232.73" x2="118.08" y2="240.46" stroke="#D4AF37" stroke-width="1" opacity="0.85"/><line x1="97.00" y1="223.14" x2="93.00" y2="230.07" stroke="#D4AF37" stroke-width="1" opacity="0.85"/><line x1="81.36" y1="203.64" x2="71.46" y2="213.54" stroke="#D4AF37" stroke-width="1" opacity="0.85"/><line x1="61.86" y1="188.00" x2="54.93" y2="192.00" stroke="#D4AF37" stroke-width="1" opacity="0.85"/><line x1="52.27" y1="164.85" x2="44.54" y2="166.92" stroke="#D4AF37" stroke-width="1" opacity="0.85"/><line x1="55.00" y1="140.00" x2="41.00" y2="140.00" stroke="#D4AF37" stroke-width="2" opacity="0.85"/><line x1="52.27" y1="115.15" x2="44.54" y2="113.08" stroke="#D4AF37" stroke-width="1" opacity="0.85"/><line x1="61.86" y1="92.00" x2="54.93" y2="88.00" stroke="#D4AF37" stroke-width="1" opacity="0.85"/><line x1="81.36" y1="76.36" x2="71.46" y2="66.46" stroke="#D4AF37" stroke-width="1" opacity="0.85"/><line x1="97.00" y1="56.86" x2="93.00" y2="49.93" stroke="#D4AF37" stroke-width="1" opacity="0.85"/><line x1="120.15" y1="47.27" x2="118.08" y2="39.54" stroke="#D4AF37" stroke-width="1" opacity="0.85"/><line x1="145.00" y1="50.00" x2="145.00" y2="36.00" stroke="#D4AF37" stroke-width="2" opacity="0.85"/><line x1="169.85" y1="47.27" x2="171.92" y2="39.54" stroke="#D4AF37" stroke-width="1" opacity="0.85"/><line x1="193.00" y1="56.86" x2="197.00" y2="49.93" stroke="#D4AF37" stroke-width="1" opacity="0.85"/><line x1="208.64" y1="76.36" x2="218.54" y2="66.46" stroke="#D4AF37" stroke-width="1" opacity="0.85"/><line x1="228.14" y1="92.00" x2="235.07" y2="88.00" stroke="#D4AF37" stroke-width="1" opacity="0.85"/><line x1="237.73" y1="115.15" x2="245.46" y2="113.08" stroke="#D4AF37" stroke-width="1" opacity="0.85"/>
+    <!-- Cardinal Diamond Pointers -->
+    <polygon points="145,30 149,36 145,42 141,36" fill="#F2D272"/>
+    <polygon points="145,238 149,244 145,250 141,244" fill="#F2D272"/>
+    <polygon points="35,140 41,136 47,140 41,144" fill="#F2D272"/>
+    <polygon points="243,140 249,136 255,140 249,144" fill="#F2D272"/>
+  </g>
+
+  <!-- Counter-Rotating Inner Celestial & Clockwork Ring -->
+  <g>
+    <animateTransform attributeName="transform" type="rotate" from="360 145 140" to="0 145 140" dur="60s" repeatCount="indefinite"/>
+    <circle cx="145" cy="140" r="76" fill="none" stroke="#43A897" stroke-width="1.2" stroke-dasharray="10 6" opacity="0.7"/>
+    <rect x="91" y="86" width="108" height="108" fill="none" stroke="#7A6427" stroke-width="0.8" opacity="0.38" transform="rotate(45 145 140)"/>
+    <rect x="91" y="86" width="108" height="108" fill="none" stroke="#7A6427" stroke-width="0.8" opacity="0.38"/>
+  </g>
+
+  <!-- Central 7-Spoked Kubernetes Helm & Polyhedral Core -->
+  <g>
+    <animateTransform attributeName="transform" type="rotate" from="0 145 140" to="360 145 140" dur="140s" repeatCount="indefinite"/>
+    <circle cx="145" cy="140" r="52" fill="none" stroke="url(#gold-grad-dark)" stroke-width="5.2"/>
+    <circle cx="145" cy="140" r="46" fill="none" stroke="#7A6427" stroke-width="1" opacity="0.7"/>
+    <polygon points="145.00,104.00 173.15,117.55 180.10,148.01 160.62,172.43 129.38,172.43 109.90,148.01 116.85,117.55" fill="none" stroke="#43A897" stroke-width="1.2" opacity="0.65"/>
+    <line x1="145.00" y1="124.00" x2="145.00" y2="76.00" stroke="#F2D272" stroke-width="3.2" stroke-linecap="round"/><circle cx="145.00" cy="74.00" r="3.4" fill="#13111C" stroke="#F2D272" stroke-width="1.2"/><line x1="157.51" y1="130.02" x2="195.04" y2="100.10" stroke="#F2D272" stroke-width="3.2" stroke-linecap="round"/><circle cx="196.60" cy="98.85" r="3.4" fill="#13111C" stroke="#F2D272" stroke-width="1.2"/><line x1="160.60" y1="143.56" x2="207.40" y2="154.24" stroke="#F2D272" stroke-width="3.2" stroke-linecap="round"/><circle cx="209.35" cy="154.69" r="3.4" fill="#13111C" stroke="#F2D272" stroke-width="1.2"/><line x1="151.94" y1="154.42" x2="172.77" y2="197.66" stroke="#F2D272" stroke-width="3.2" stroke-linecap="round"/><circle cx="173.64" cy="199.46" r="3.4" fill="#13111C" stroke="#F2D272" stroke-width="1.2"/><line x1="138.06" y1="154.42" x2="117.23" y2="197.66" stroke="#F2D272" stroke-width="3.2" stroke-linecap="round"/><circle cx="116.36" cy="199.46" r="3.4" fill="#13111C" stroke="#F2D272" stroke-width="1.2"/><line x1="129.40" y1="143.56" x2="82.60" y2="154.24" stroke="#F2D272" stroke-width="3.2" stroke-linecap="round"/><circle cx="80.65" cy="154.69" r="3.4" fill="#13111C" stroke="#F2D272" stroke-width="1.2"/><line x1="132.49" y1="130.02" x2="94.96" y2="100.10" stroke="#F2D272" stroke-width="3.2" stroke-linecap="round"/><circle cx="93.40" cy="98.85" r="3.4" fill="#13111C" stroke="#F2D272" stroke-width="1.2"/>
+    <circle cx="145" cy="140" r="16" fill="#13111C" stroke="#F2D272" stroke-width="2.6"/>
+    <circle cx="145" cy="140" r="7" fill="#43A897">
+      <animate attributeName="opacity" values="0.65;1;0.65" dur="3.4s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Vertical Filigree Separator -->
+  <line x1="286" y1="42" x2="286" y2="238" stroke="#7A6427" stroke-width="1" opacity="0.45"/>
+  <polygon points="286,134 291,140 286,146 281,140" fill="#D4AF37" opacity="0.85"/>
+
+  <!-- Hero Typography -->
+  <text x="316" y="70" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" letter-spacing="3.2" fill="#D4AF37" font-weight="bold">✦  CHRONICLES OF THE CLOUD-NATIVE REALM  ✦</text>
+  <text x="316" y="122" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Palatino, serif" font-size="44" letter-spacing="3" fill="#F0E8D5" font-weight="bold">MOFI RAHMAN</text>
+  <text x="316" y="156" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Palatino, serif" font-size="16" fill="#B5AA95">Developer Relations Engineer @ Google  ·  Kubernetes &amp; Agent Substrate</text>
+
+  <!-- Ornamental Rule -->
+  <line x1="316" y1="176" x2="564" y2="176" stroke="#7A6427" stroke-width="1" opacity="0.65"/>
+  <polygon points="574,171 579,176 574,181 569,176" fill="#D4AF37"/>
+  <line x1="584" y1="176" x2="846" y2="176" stroke="#7A6427" stroke-width="1" opacity="0.65"/>
+
+  <!-- Three Gilded Class / Domain Badges -->
+  <g font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="bold">
+    <rect x="316" y="198" width="136" height="32" rx="4" fill="#1B1727" stroke="#7A6427" stroke-width="1.1"/>
+    <text x="384" y="218" text-anchor="middle" fill="#F2D272">◆ CRAFT: Go</text>
+
+    <rect x="466" y="198" width="184" height="32" rx="4" fill="#1B1727" stroke="#7A6427" stroke-width="1.1"/>
+    <text x="558" y="218" text-anchor="middle" fill="#F0E8D5">◆ REALM: Agentic K8s</text>
+
+    <rect x="664" y="198" width="182" height="32" rx="4" fill="#1B1727" stroke="#7A6427" stroke-width="1.1"/>
+    <text x="755" y="218" text-anchor="middle" fill="#D64D62">◆ LORE: High-Fantasy</text>
+  </g>
+</svg>

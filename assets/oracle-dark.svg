@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 195" width="900" height="195" role="img" aria-label="Daily Arcane Oracle: Astral Suspension of the Idle Swarm">
+  <defs>
+    <linearGradient id="oracle-bg-dark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#13111C"/>
+      <stop offset="100%" stop-color="#1B1727"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="2" y="2" width="896" height="191" rx="8" fill="url(#oracle-bg-dark)"/>
+  <rect x="10" y="10" width="880" height="175" rx="6" fill="none" stroke="#D4AF37" stroke-width="1.3" opacity="0.8"/>
+  <rect x="16" y="16" width="868" height="163" rx="4" fill="none" stroke="#7A6427" stroke-width="0.8" opacity="0.45"/>
+
+  <!-- Left Icosahedron (d20) Emblem -->
+  <g transform="translate(98,98)">
+    <circle cx="0" cy="0" r="64" fill="none" stroke="#F2D272" stroke-width="0.9" stroke-dasharray="3 4" opacity="0.55">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="48s" repeatCount="indefinite"/>
+    </circle>
+    <!-- Outer Hexagon of d20 -->
+    <polygon points="0,-52 45,-26 45,26 0,52 -45,26 -45,-26" fill="#0D1017" stroke="#F2D272" stroke-width="2"/>
+    <!-- Internal Icosahedron Facet Lines -->
+    <polygon points="0,-32 30,18 -30,18" fill="none" stroke="#7A6427" stroke-width="1.2" opacity="0.78"/>
+    <line x1="0" y1="-52" x2="0" y2="-32" stroke="#7A6427" stroke-width="1.1" opacity="0.7"/>
+    <line x1="45" y1="-26" x2="0" y2="-32" stroke="#7A6427" stroke-width="1" opacity="0.55"/>
+    <line x1="-45" y1="-26" x2="0" y2="-32" stroke="#7A6427" stroke-width="1" opacity="0.55"/>
+    <line x1="45" y1="-26" x2="30" y2="18" stroke="#7A6427" stroke-width="1" opacity="0.55"/>
+    <line x1="-45" y1="-26" x2="-30" y2="18" stroke="#7A6427" stroke-width="1" opacity="0.55"/>
+    <line x1="45" y1="26" x2="30" y2="18" stroke="#7A6427" stroke-width="1.1" opacity="0.7"/>
+    <line x1="-45" y1="26" x2="-30" y2="18" stroke="#7A6427" stroke-width="1.1" opacity="0.7"/>
+    <line x1="0" y1="52" x2="30" y2="18" stroke="#7A6427" stroke-width="1" opacity="0.55"/>
+    <line x1="0" y1="52" x2="-30" y2="18" stroke="#7A6427" stroke-width="1" opacity="0.55"/>
+    <text x="0" y="9" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Palatino, serif" font-size="25" font-weight="bold" fill="#F2D272">18</text>
+  </g>
+
+  <!-- Right Omen Content -->
+  <text x="194" y="45" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" letter-spacing="2" fill="#F2D272" font-weight="bold">THE DAILY ARCANE ORACLE  ·  2026-12-16  ·  DAILY OMEN</text>
+  <text x="194" y="76" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Palatino, serif" font-size="22" font-weight="bold" fill="#F2D272">Astral Suspension of the Idle Swarm</text>
+  <text x="194" y="106" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Palatino, serif" font-size="14" fill="#F0E8D5">Forty dormant agents folded their memory into crystal snapshots</text><text x="194" y="127" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Palatino, serif" font-size="14" fill="#F0E8D5">via Agent Substrate, returning vast CPU to the pool.</text>
+  <text x="194" y="156" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Palatino, serif" font-size="13" font-style="italic" fill="#B5AA95">Omen: Sleep lightly; awaken in under half a second when summoned.</text>
+</svg>

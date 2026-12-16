@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" role="img" aria-label="World Boss: The OOMKill Hydra (84/100 HP)">
+  <defs>
+    <linearGradient id="boss-bg-light" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FBF7EE"/>
+      <stop offset="100%" stop-color="#F2E8D4"/>
+    </linearGradient>
+    <linearGradient id="hp-fill-light" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#882232"/>
+      <stop offset="100%" stop-color="#B3394A"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="2" y="2" width="896" height="216" rx="8" fill="url(#boss-bg-light)"/>
+  <rect x="10" y="10" width="880" height="200" rx="6" fill="none" stroke="#B3394A" stroke-width="1.4" opacity="0.85"/>
+  <rect x="16" y="16" width="868" height="188" rx="4" fill="none" stroke="#C8B07B" stroke-width="0.8" opacity="0.45"/>
+
+  <!-- Subtle Ember Pulse at Top Corners -->
+  <circle cx="28" cy="28" r="3" fill="#B3394A">
+    <animate attributeName="opacity" values="0.4;1;0.4" dur="2.6s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="872" cy="28" r="3" fill="#B3394A">
+    <animate attributeName="opacity" values="1;0.4;1" dur="2.6s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Header Strip -->
+  <text x="44" y="46" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" letter-spacing="2" fill="#B3394A" font-weight="bold">RAID ENCOUNTER #1  ·  SCOURGE OF UNBOUNDED HEAPS</text>
+
+  <rect x="708" y="28" width="148" height="26" rx="4" fill="#FAF5EA" stroke="#C8B07B" stroke-width="1"/>
+  <text x="782" y="45" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="bold" fill="#B88B32">BEASTS SLAIN: 0</text>
+
+  <!-- Boss Name & Lore -->
+  <text x="44" y="84" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Palatino, serif" font-size="27" font-weight="bold" fill="#231E1A">The OOMKill Hydra</text>
+  <text x="44" y="109" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Palatino, serif" font-size="14" font-style="italic" fill="#5B5144">Sever one memory-leaking container and two more awaken in CrashLoopBackOff.</text>
+
+  <!-- Beveled Health Bar -->
+  <rect x="44" y="128" width="812" height="28" rx="5" fill="#E2D6BE" stroke="#9A7225" stroke-width="1.5"/>
+  <rect x="46" y="130" width="678.08" height="24" rx="4" fill="url(#hp-fill-light)"/>
+  <rect x="46" y="131" width="678.08" height="7" rx="2" fill="#FFFFFF" opacity="0.14"/>
+  <!-- Studs -->
+  <polygon points="44,142 38,136 38,148" fill="#9A7225"/>
+  <polygon points="856,142 862,136 862,148" fill="#9A7225"/>
+  <text x="450" y="147" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13.5" font-weight="bold" fill="#FFFFFF" stroke="#000000" stroke-width="0.4" paint-order="stroke">84 / 100 HP</text>
+
+  <!-- Last Strike Footer -->
+  <text x="44" y="186" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#5B5144">Last Strike: @moficodes rolled 16 (16 dmg) — Opened the raid with a crisp Go goroutine…</text>
+</svg>

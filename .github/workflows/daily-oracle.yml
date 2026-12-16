@@ -1,0 +1,38 @@
+name: Daily Arcane Oracle
+
+on:
+  schedule:
+    - cron: "0 13 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-state
+  cancel-in-progress: false
+
+jobs:
+  roll-oracle:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Go
+        uses: actions/setup-go@v5
+        with:
+          go-version: "1.24"
+
+      - name: Roll Daily Arcane Oracle
+        run: go run ./cmd/chronicle oracle
+
+      - name: Commit updated oracle assets
+        run: |
+          if [ -n "$(git status --porcelain data/state.json assets README.md)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/state.json assets README.md
+            git commit -m "oracle: cast today's arcane d20 omen"
+            git push
+          fi

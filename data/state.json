@@ -1,0 +1,38 @@
+{
+  "oracle": {
+    "date": "2026-12-16",
+    "roll": 18,
+    "title": "Astral Suspension of the Idle Swarm",
+    "narrative": "Forty dormant agents folded their memory into crystal snapshots via Agent Substrate, returning vast CPU to the pool.",
+    "effect": "Omen: Sleep lightly; awaken in under half a second when summoned."
+  },
+  "raid": {
+    "encounter_number": 1,
+    "boss_id": "oomkill-hydra",
+    "boss_name": "The OOMKill Hydra",
+    "boss_title": "Scourge of Unbounded Heaps",
+    "boss_lore": "Sever one memory-leaking container and two more awaken in CrashLoopBackOff.",
+    "current_hp": 84,
+    "max_hp": 100,
+    "total_defeated": 0,
+    "last_strike": {
+      "user": "moficodes",
+      "roll": 16,
+      "damage": 16,
+      "crit": false,
+      "summary": "Opened the raid with a crisp Go goroutine volley",
+      "date": "2026-12-16"
+    },
+    "recent_strikes": {},
+    "slayers": []
+  },
+  "ledger": [
+    {
+      "user": "moficodes",
+      "roll": 20,
+      "fate_title": "Mythic Rollout",
+      "message": "The hearth is lit and the astrolabe is aligned — welcome, traveler!",
+      "date": "2026-12-16"
+    }
+  ]
+}
