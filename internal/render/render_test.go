@@ -33,16 +33,16 @@ func sampleState() *state.State {
 		Oracle: state.OracleState{
 			Date:      "2026-12-16",
 			Roll:      18,
-			Title:     "Astral Suspension & <Chaos> 'Test'",
-			Narrative: "Forty dormant agents folded their memory into crystal snapshots via Agent Substrate & gVisor.",
-			Effect:    "Omen: Sleep lightly & awaken in < 500ms.",
+			Title:     "Astral suspension and <Chaos> 'Test'",
+			Narrative: "Forty dormant agents saved memory into snapshots via Agent Substrate and gVisor.",
+			Effect:    "Sleep light and resume in < 500ms.",
 		},
 		Raid: state.RaidState{
 			EncounterNumber: 1,
 			BossID:          "oomkill-hydra",
 			BossName:        "The OOMKill Hydra",
-			BossTitle:       "Scourge of Unbounded Heaps",
-			BossLore:        "Sever one memory-leaking container & two more awaken in CrashLoopBackOff.",
+			BossTitle:       "Scourge of unbounded heaps",
+			BossLore:        "Cut down one memory-leaking container and two more wake in CrashLoopBackOff.",
 			CurrentHP:       84,
 			MaxHP:           100,
 			TotalDefeated:   0,
@@ -51,7 +51,7 @@ func sampleState() *state.State {
 				Roll:    16,
 				Damage:  16,
 				Crit:    false,
-				Summary: "Heavy strike for 16 dmg",
+				Summary: "Heavy strike for 16 damage.",
 				Date:    "2026-12-16",
 			},
 			RecentStrikes: map[string]string{},
@@ -60,8 +60,8 @@ func sampleState() *state.State {
 			{
 				User:      "moficodes",
 				Roll:      20,
-				FateTitle: "Mythic Rollout",
-				Message:   "The hearth is lit — welcome, traveler!",
+				FateTitle: "Mythic rollout",
+				Message:   "The hearth is lit and the astrolabe is aligned. Welcome, traveler.",
 				Date:      "2026-12-16",
 			},
 		},
@@ -201,8 +201,8 @@ func TestBossStrikeCritDefeatAndCooldown(t *testing.T) {
 	if len(s.Raid.Slayers) != 1 || s.Raid.Slayers[0].User != "moficodes" {
 		t.Fatalf("slayer not recorded: %+v", s.Raid.Slayers)
 	}
-	if !strings.Contains(killReply, "KILLING BLOW") {
-		t.Fatalf("expected killing blow celebration, got: %s", killReply)
+	if !strings.Contains(killReply, "vanquished") {
+		t.Fatalf("expected vanquished celebration, got: %s", killReply)
 	}
 }
 
@@ -229,5 +229,27 @@ func TestUpdateREADMEIdempotent(t *testing.T) {
 	second, _ := os.ReadFile(readme)
 	if string(first) != string(second) {
 		t.Fatalf("UpdateREADME not idempotent:\n%s\n---\n%s", first, second)
+	}
+}
+
+func TestNoEmOrEnDashesInGeneratedOutput(t *testing.T) {
+	dir := t.TempDir()
+	s := sampleState()
+	if err := render.WriteAllSVGs(dir, s); err != nil {
+		t.Fatalf("WriteAllSVGs failed: %v", err)
+	}
+	entries, err := os.ReadDir(dir)
+	if err != nil {
+		t.Fatal(err)
+	}
+	for _, e := range entries {
+		raw, err := os.ReadFile(filepath.Join(dir, e.Name()))
+		if err != nil {
+			t.Fatal(err)
+		}
+		text := string(raw)
+		if strings.ContainsAny(text, "\u2014\u2013") {
+			t.Fatalf("%s contains em or en dash", e.Name())
+		}
 	}
 }

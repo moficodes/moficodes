@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" width="900" height="280" role="img" aria-label="Mofi Rahman — Developer Relations Engineer at Google">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" width="900" height="280" role="img" aria-label="Mofi Rahman, Developer Relations Engineer at Google">
   <defs>
     <linearGradient id="bg-dark" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#0D1017"/>
@@ -95,9 +95,9 @@
   <polygon points="286,134 291,140 286,146 281,140" fill="#D4AF37" opacity="0.85"/>
 
   <!-- Hero Typography -->
-  <text x="316" y="70" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" letter-spacing="3.2" fill="#D4AF37" font-weight="bold">✦  CHRONICLES OF THE CLOUD-NATIVE REALM  ✦</text>
+  <text x="316" y="70" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" letter-spacing="3.2" fill="#D4AF37" font-weight="bold">CHRONICLES OF THE CLOUD-NATIVE REALM</text>
   <text x="316" y="122" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Palatino, serif" font-size="44" letter-spacing="3" fill="#F0E8D5" font-weight="bold">MOFI RAHMAN</text>
-  <text x="316" y="156" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Palatino, serif" font-size="16" fill="#B5AA95">Developer Relations Engineer @ Google  ·  Kubernetes &amp; Agent Substrate</text>
+  <text x="316" y="156" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Palatino, serif" font-size="15.5" fill="#B5AA95">Developer Relations Engineer at Google, Kubernetes and Agent Substrate</text>
 
   <!-- Ornamental Rule -->
   <line x1="316" y1="176" x2="564" y2="176" stroke="#7A6427" stroke-width="1" opacity="0.65"/>
@@ -106,13 +106,13 @@
 
   <!-- Three Gilded Class / Domain Badges -->
   <g font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="bold">
-    <rect x="316" y="198" width="136" height="32" rx="4" fill="#1B1727" stroke="#7A6427" stroke-width="1.1"/>
-    <text x="384" y="218" text-anchor="middle" fill="#F2D272">◆ CRAFT: Go</text>
+    <rect x="316" y="198" width="110" height="32" rx="4" fill="#1B1727" stroke="#7A6427" stroke-width="1.1"/>
+    <text x="371" y="218" text-anchor="middle" fill="#F2D272">GO</text>
 
-    <rect x="466" y="198" width="184" height="32" rx="4" fill="#1B1727" stroke="#7A6427" stroke-width="1.1"/>
-    <text x="558" y="218" text-anchor="middle" fill="#F0E8D5">◆ REALM: Agentic K8s</text>
+    <rect x="440" y="198" width="206" height="32" rx="4" fill="#1B1727" stroke="#7A6427" stroke-width="1.1"/>
+    <text x="543" y="218" text-anchor="middle" fill="#F0E8D5">AGENTIC KUBERNETES</text>
 
-    <rect x="664" y="198" width="182" height="32" rx="4" fill="#1B1727" stroke="#7A6427" stroke-width="1.1"/>
-    <text x="755" y="218" text-anchor="middle" fill="#D64D62">◆ LORE: High-Fantasy</text>
+    <rect x="660" y="198" width="186" height="32" rx="4" fill="#1B1727" stroke="#7A6427" stroke-width="1.1"/>
+    <text x="753" y="218" text-anchor="middle" fill="#D64D62">HIGH-FANTASY TTRPG</text>
   </g>
 </svg>

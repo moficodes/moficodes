@@ -1,4 +1,4 @@
-name: "⚔️ Strike the World Boss"
+name: "Strike the World Boss"
 description: "Roll 1d20 to deal damage to the active Community Raid Boss."
 title: "[Raid] Strike the World Boss"
 labels: ["raid"]
@@ -6,16 +6,18 @@ body:
   - type: markdown
     attributes:
       value: |
-        Charge into the fray! Submit this issue to roll **1d20** against the active Community Raid Boss.
-        - **2–19:** Deals damage equal to your roll.
-        - **Nat 20:** Critical Hit for **30 damage**!
-        - **Nat 1:** Glancing graze for **1 damage** (with comedic cluster fallout).
-        If your blow drops the boss to **0 HP**, you claim a spot in the **Hall of Slayers** and summon the next mythic beast!
+        Submit this issue to roll 1d20 against the active Community Raid Boss.
+
+        - Rolls from 2 to 19 deal damage equal to your roll.
+        - A natural 20 is a critical hit for 30 damage.
+        - A natural 1 grazes the beast for 1 damage.
+
+        If your blow drops the boss to 0 HP, your name enters the Hall of Slayers and the next beast appears.
   - type: input
     id: cry
     attributes:
-      label: "Battle Cry (optional)"
-      description: "An optional one-liner shouted as you strike (max 60 chars)."
+      label: "Battle cry (optional)"
+      description: "An optional one-liner shouted as you strike (maximum 60 characters)."
       placeholder: "For the control plane!"
     validations:
       required: false

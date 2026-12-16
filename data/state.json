@@ -2,16 +2,16 @@
   "oracle": {
     "date": "2026-12-16",
     "roll": 14,
-    "title": "Lanterns of the Open Telemetry",
-    "narrative": "Every span and trace aligned like constellations above the Gothic spire, pinpointing a subtle retry storm in seconds.",
-    "effect": "Omen: Clarity of sight turns guesswork into craft."
+    "title": "Lanterns of OpenTelemetry",
+    "narrative": "Spans and traces lined up like constellations above the spire and exposed a hidden retry storm in seconds.",
+    "effect": "Clear traces turn guesswork into craft."
   },
   "raid": {
     "encounter_number": 1,
     "boss_id": "oomkill-hydra",
     "boss_name": "The OOMKill Hydra",
-    "boss_title": "Scourge of Unbounded Heaps",
-    "boss_lore": "Sever one memory-leaking container and two more awaken in CrashLoopBackOff.",
+    "boss_title": "Scourge of unbounded heaps",
+    "boss_lore": "Cut down one memory-leaking container and two more wake in CrashLoopBackOff.",
     "current_hp": 84,
     "max_hp": 100,
     "total_defeated": 0,
@@ -20,17 +20,18 @@
       "roll": 16,
       "damage": 16,
       "crit": false,
-      "summary": "Opened the raid with a crisp Go goroutine volley",
+      "summary": "Opened the raid with a Go goroutine volley.",
       "date": "2026-12-16"
     },
+    "recent_strikes": {},
     "slayers": []
   },
   "ledger": [
     {
       "user": "moficodes",
       "roll": 20,
-      "fate_title": "Mythic Rollout",
-      "message": "The hearth is lit and the astrolabe is aligned — welcome, traveler!",
+      "fate_title": "Mythic rollout",
+      "message": "The hearth is lit and the astrolabe is aligned. Welcome, traveler.",
       "date": "2026-12-16"
     }
   ]

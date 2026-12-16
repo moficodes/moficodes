@@ -61,7 +61,7 @@ func replaceMarkerBlock(doc, startMarker, endMarker, replacement string) (string
 
 func buildLedgerTable(entries []state.LedgerEntry) string {
 	if len(entries) == 0 {
-		return "_No travelers have inscribed the ledger yet. Click the plaque above to roll the first d20!_"
+		return "_No travelers have signed the ledger yet. Click the button above to roll the first d20._"
 	}
 	var b strings.Builder
 	b.WriteString("| Adventurer | d20 | Fate | Tavern Note | Date |\n")
@@ -79,7 +79,7 @@ func buildLedgerTable(entries []state.LedgerEntry) string {
 
 func buildSlayersTable(slayers []state.SlayerRecord) string {
 	if len(slayers) == 0 {
-		return "_The Hall of Slayers awaits its first Champion — strike the active beast above!_"
+		return "_The Hall of Slayers has no champions yet. Strike the active beast above._"
 	}
 	var b strings.Builder
 	b.WriteString("| Encounter | Vanquished Beast | Champion | Killing Roll | Date |\n")
@@ -88,7 +88,7 @@ func buildSlayersTable(slayers []state.SlayerRecord) string {
 		user := state.SanitizeText(sl.User, 39)
 		boss := state.SanitizeText(sl.BossName, 48)
 		date := state.SanitizeText(sl.Date, 16)
-		fmt.Fprintf(&b, "| #%d | %s | [@%s](https://github.com/%s) | `%d` (%d dmg) | %s |\n",
+		fmt.Fprintf(&b, "| #%d | %s | [@%s](https://github.com/%s) | `%d` (%d damage) | %s |\n",
 			sl.EncounterNumber, boss, user, user, sl.Roll, sl.Damage, date)
 	}
 	return b.String()

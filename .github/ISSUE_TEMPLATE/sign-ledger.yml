@@ -1,18 +1,18 @@
-name: "🎲 Sign the Wayfarer's Ledger"
-description: "Roll a d20 and inscribe your greeting on Mofi's profile ledger."
+name: "Sign the Wayfarer's Ledger"
+description: "Roll a d20 and write a greeting on Mofi's profile ledger."
 title: "[Ledger] Roll a d20 & Sign the Ledger"
 labels: ["ledger"]
 body:
   - type: markdown
     attributes:
       value: |
-        Welcome to the tavern! Submit this issue as-is (or add an optional one-line note below).
-        A Go GitHub Action will roll a real `d20` for you, reply with your fate, close this issue, and inscribe your name on the profile ledger.
+        Welcome to the tavern. Submit this issue as-is or add an optional one-line note below.
+        A Go GitHub Action rolls a real `d20`, replies with your omen, closes the issue, and adds your name to the profile ledger.
   - type: input
     id: note
     attributes:
-      label: "Tavern Note (optional)"
-      description: "A short hello, favorite TTRPG memory, or cluster blessing (max 72 chars)."
-      placeholder: "May your pods stay Ready and your d20s land on 20!"
+      label: "Tavern note (optional)"
+      description: "A short hello, tabletop memory, or cluster blessing (maximum 72 characters)."
+      placeholder: "May your pods stay Ready and your d20s land on 20."
     validations:
       required: false

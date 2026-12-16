@@ -173,7 +173,7 @@ func SanitizeText(s string, maxLen int) string {
 	if maxLen > 0 {
 		runes := []rune(out)
 		if len(runes) > maxLen {
-			out = strings.TrimSpace(string(runes[:maxLen-1])) + "…"
+			out = strings.TrimSpace(string(runes[:maxLen-3])) + "..."
 		}
 	}
 	return out
@@ -265,12 +265,10 @@ func ApplyLedgerSign(s *State, rawUser, rawMsg string, roll int, now time.Time) 
 	s.Ledger = updated
 
 	reply := fmt.Sprintf(
-		"### 🎲 Wayfarer's Ledger — Fate Sealed\n\n"+
-			"Welcome to the tavern, **@%s**!\n\n"+
-			"- **Roll:** `%d` (d20) — **%s · %s**\n"+
-			"- **Omen:** %s\n"+
-			"- **Inscribed Note:** %q\n\n"+
-			"Your name has been inscribed on [the profile ledger](https://github.com/moficodes/moficodes#the-wayfarers-ledger).",
+		"### Wayfarer's ledger\n\n"+
+			"Welcome to the tavern, @%s. You rolled `%d` on a d20 (%s, %s).\n\n"+
+			"%s\n\n"+
+			"Your note %q is now inscribed on [the profile ledger](https://github.com/moficodes/moficodes#the-wayfarers-ledger).",
 		user, roll, badge, fateTitle, flavor, note,
 	)
 	return entry, reply, nil
@@ -298,9 +296,9 @@ func ApplyBossStrike(s *State, rawUser, rawCry string, roll int, now time.Time, 
 						mins = 1
 					}
 					reply := fmt.Sprintf(
-						"### 🕯️ Rest by the Hearth, @%s\n\n"+
-							"Your blade is still cooling from your last strike against **%s**.\n\n"+
-							"Catch your breath for ~**%d minute(s)** before leaping back into the fray!",
+						"### Rest by the hearth, @%s\n\n"+
+							"Your blade is still cooling from your last strike against %s.\n\n"+
+							"Wait about %d minute(s) before leaping back into the fray.",
 						user, s.Raid.BossName, mins,
 					)
 					return reply, false, nil
@@ -349,17 +347,13 @@ func ApplyBossStrike(s *State, rawUser, rawCry string, roll int, now time.Time, 
 		s.Raid.CurrentHP = newHP
 		cryLine := ""
 		if cry != "" {
-			cryLine = fmt.Sprintf("- **Battle Cry:** %q\n", cry)
+			cryLine = fmt.Sprintf("\n\nBattle cry: %q", cry)
 		}
 		reply := fmt.Sprintf(
-			"### ⚔️ Community Raid — Strike Landed!\n\n"+
-				"**@%s** charged **%s** (Encounter #%d)!\n\n"+
-				"- **Roll:** `%d` (d20)\n"+
-				"- **Damage Dealt:** **%d HP** (%s)\n"+
-				"%s"+
-				"- **Remaining Boss HP:** `%d / %d HP`\n\n"+
-				"%s",
-			user, prevBossName, prevEncounter, roll, damage, summary, cryLine, s.Raid.CurrentHP, s.Raid.MaxHP, narrative,
+			"### Community raid strike\n\n"+
+				"@%s charged %s in Encounter #%d, rolled `%d` on a d20, and dealt %d damage (%s). "+
+				"%s%s\n\nRemaining boss HP is `%d / %d HP`.",
+			user, prevBossName, prevEncounter, roll, damage, summary, narrative, cryLine, s.Raid.CurrentHP, s.Raid.MaxHP,
 		)
 		return reply, true, nil
 	}
@@ -394,13 +388,11 @@ func ApplyBossStrike(s *State, rawUser, rawCry string, roll int, now time.Time, 
 	s.Raid.MaxHP = next.MaxHP
 
 	reply := fmt.Sprintf(
-		"### 🏆 KILLING BLOW — %s VANQUISHED!\n\n"+
-			"Hail **@%s**, Champion of Encounter #%d!\n\n"+
-			"- **Roll:** `%d` (d20) — **%d damage**\n"+
-			"- **Chronicle:** %s\n\n"+
-			"Your name has been etched into the **Hall of Slayers**.\n\n"+
+		"### %s vanquished\n\n"+
+			"Hail @%s, champion of Encounter #%d. You rolled `%d` on a d20 and dealt %d damage. %s\n\n"+
+			"Your name is now etched into the Hall of Slayers.\n\n"+
 			"---\n"+
-			"**A new tremor shakes the realm…** Encounter #%d begins: **%s** (*%s*) enters with **%d / %d HP**!",
+			"A new tremor shakes the realm. Encounter #%d begins with %s (%s) at `%d / %d HP`.",
 		prevBossName, user, prevEncounter, roll, damage, narrative,
 		s.Raid.EncounterNumber, next.Name, next.Title, next.MaxHP, next.MaxHP,
 	)

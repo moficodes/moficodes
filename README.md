@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-    <img alt="Mofi Rahman — Developer Relations Engineer at Google | Kubernetes & Agent Substrate" src="./assets/banner-dark.svg" width="100%" />
+    <img alt="Mofi Rahman, Developer Relations Engineer at Google, Kubernetes and Agent Substrate" src="./assets/banner-dark.svg" width="100%" />
   </picture>
 
   <br /><br />
@@ -16,11 +16,11 @@
 
 <br />
 
-### 🕯️ The Adventurer's Folio
+### The adventurer's folio
 
-Hail, traveler. I am **Mofi Rahman** — a **Developer Relations Engineer at Google**, spending my days guiding builders across the cloud-native frontier with **Kubernetes** and **Agent Substrate** (running stateful, isolated agentic workloads on Kubernetes), armed almost always with **Go**.
+Hail, traveler. I am Mofi Rahman, a Developer Relations Engineer at Google. I work on Kubernetes and Agent Substrate, where I help teams run stateful, isolated AI agent workloads on Kubernetes in Go.
 
-By night, I am a devoted **tabletop RPG** enthusiast drawn to high-fantasy realms, Gothic cathedrals, and early-civilization brass & clockwork worlds — crafting tools and stories for fellow Game Masters and players.
+Outside of work, I run tabletop RPGs and build tools for Game Masters and players. My favorite settings mix high fantasy, Gothic architecture, and early-civilization brass and clockwork.
 
 <div align="center">
   <picture>
@@ -30,34 +30,34 @@ By night, I am a devoted **tabletop RPG** enthusiast drawn to high-fantasy realm
   </picture>
 </div>
 
-### ⚔️ The Quest Board — Engineering Realms
+### The quest board
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>✦ <a href="https://github.com/agent-substrate/substrate">Agent Substrate</a> · <em>The Astral Runtime</em></h4>
-      <p>An open-source, CNCF Sandbox execution runtime for stateful AI agents on Kubernetes — featuring sub-second suspend/resume (<em>stateful teleportation</em>) and secure-by-default sandboxing.</p>
+      <h4><a href="https://github.com/agent-substrate/substrate">Agent Substrate</a>, <em>The Astral Runtime</em></h4>
+      <p>A CNCF Sandbox execution runtime for stateful AI agents on Kubernetes. It snapshots idle agents to object storage and resumes them in under 500 milliseconds inside isolated sandboxes.</p>
     </td>
     <td width="50%" valign="top">
-      <h4>✦ <a href="https://github.com/GoogleCloudPlatform/scion">Scion</a> · <em>The Warded Guildhall</em></h4>
-      <p>Multi-agent orchestration across containers, Git worktrees, and Kubernetes — granting autonomous coding agents freedom to build inside isolated, least-privilege sanctums.</p>
+      <h4><a href="https://github.com/GoogleCloudPlatform/scion">Scion</a>, <em>The Warded Guildhall</em></h4>
+      <p>A multi-agent orchestrator across containers, Git worktrees, and Kubernetes. Each autonomous coding agent gets its own sandboxed workspace and short-lived credentials.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>✦ <a href="https://github.com/kubernetes/kubernetes">Kubernetes</a> · <em>The World Engine</em></h4>
-      <p>The orchestration bedrock powering modern distributed systems, GKE workloads, and the next wave of cloud-native AI infrastructure.</p>
+      <h4><a href="https://github.com/kubernetes/kubernetes">Kubernetes</a>, <em>The World Engine</em></h4>
+      <p>Open-source container orchestration for distributed systems, GKE clusters, and AI workloads at scale.</p>
     </td>
     <td width="50%" valign="top">
-      <h4>✦ <a href="https://github.com/GoogleCloudPlatform/microservices-demo">Microservices Demo</a> · <em>The Grand Bazaar</em></h4>
-      <p>Google Cloud's cloud-native reference realm — a hands-on sandbox for microservices architecture, observability, and Kubernetes patterns.</p>
+      <h4><a href="https://github.com/GoogleCloudPlatform/microservices-demo">Microservices Demo</a>, <em>The Grand Bazaar</em></h4>
+      <p>Google Cloud's 11-service reference application for testing Kubernetes networking, gRPC traffic, and observability.</p>
     </td>
   </tr>
 </table>
 
-### 🎲 The Tabletop Folio — Side Quests & Artifacts
+### The tabletop folio
 
-- **⚒️ [Daggerheart Encounter Forge (`daggerheart.tabletoptown.app`)](https://daggerheart.tabletoptown.app)** — A free, community-facing web app for Game Masters to craft, balance, and run encounters with automatic Battle Point calculations. Built to keep prep smooth so the table stays immersed in the story.
+- **[Daggerheart Encounter Forge (`daggerheart.tabletoptown.app`)](https://daggerheart.tabletoptown.app)** is a free web app for Game Masters to build and balance Daggerheart encounters with automatic Battle Point math.
 
 <div align="center">
   <picture>
@@ -67,41 +67,41 @@ By night, I am a devoted **tabletop RPG** enthusiast drawn to high-fantasy realm
   </picture>
 </div>
 
-### 📜 Lore & Chronicles
+### Lore and chronicles
 
 <details>
-<summary><b>🗝️ Open the Arsenal</b> — <em>Craft, Languages &amp; Cloud-Native Runes</em></summary>
+<summary><b>Open the arsenal</b>, languages and cloud-native tools</summary>
 <br />
 
-| Discipline | Tools &amp; Runes |
+| Discipline | Tools |
 | :--- | :--- |
-| **Primary Craft** | `Go` (CLI tools, controllers, distributed services, and even the engine powering this README) |
-| **Orchestration &amp; Cloud** | `Kubernetes` · `GKE` · `Containers` · `gVisor / MicroVM Sandboxes` |
-| **Agentic Infrastructure** | `Agent Substrate` · `Scion` · `MCP` · `Stateful Agent Runtimes` |
-| **Observability &amp; Storytelling** | `OpenTelemetry` · `Live Demos` · `Conference Keynotes &amp; Workshops` |
+| Primary craft | `Go` (CLI tools, Kubernetes controllers, distributed services, and the generator behind this page) |
+| Orchestration and cloud | `Kubernetes`, `GKE`, `Containers`, `gVisor and MicroVM Sandboxes` |
+| Agentic infrastructure | `Agent Substrate`, `Scion`, `MCP`, `Stateful Agent Runtimes` |
+| Observability and talks | `OpenTelemetry`, `Live Demos`, `Conference Keynotes and Workshops` |
 
 </details>
 
 <details>
-<summary><b>📜 Chronicles &amp; Talks</b> — <em>Featured Orations from <a href="https://speaking.moficodes.dev">speaking.moficodes.dev</a></em></summary>
+<summary><b>Chronicles and talks</b>, featured sessions from <a href="https://speaking.moficodes.dev">speaking.moficodes.dev</a></summary>
 <br />
 
-- **2026** — [Build agents with Agent Platform](https://youtu.be/eIBrvOUbufY) · *Next '26 Developer Keynote*
-- **2025** — [In-Place Pod Resize in Kubernetes: Dynamic Resource Management Without Restarts](https://youtu.be/HuC4k7fmTBk) · *KubeCon NA 2025*
-- **2025** — [Yes! You can Run LLMs on Kubernetes](https://youtu.be/thCZDKZ1cAM) · *KubeCon EU 2025*
-- **2024** — [Introduction to Distributed ML Workloads with Ray on Kubernetes](https://youtu.be/M5FAI2kmcdE) · *KubeCon NA 2024*
-- **2024** — [Navigating the Processing Unit Landscape in Kubernetes for AI Use Cases](https://youtu.be/195X1yItSLc) · *KubeCon EU 2024*
-- **2024** — [Building Cloud Native AI Powered Applications with GKE](https://youtu.be/GuSGu9DDFWk) · *Gemma Developer Day 2024*
+- 2026, [Build agents with Agent Platform](https://youtu.be/eIBrvOUbufY), *Next '26 Developer Keynote*
+- 2025, [In-Place Pod Resize in Kubernetes: Dynamic Resource Management Without Restarts](https://youtu.be/HuC4k7fmTBk), *KubeCon NA 2025*
+- 2025, [Yes! You can Run LLMs on Kubernetes](https://youtu.be/thCZDKZ1cAM), *KubeCon EU 2025*
+- 2024, [Introduction to Distributed ML Workloads with Ray on Kubernetes](https://youtu.be/M5FAI2kmcdE), *KubeCon NA 2024*
+- 2024, [Navigating the Processing Unit Landscape in Kubernetes for AI Use Cases](https://youtu.be/195X1yItSLc), *KubeCon EU 2024*
+- 2024, [Building Cloud Native AI Powered Applications with GKE](https://youtu.be/GuSGu9DDFWk), *Gemma Developer Day 2024*
 
-Browse the full archive of talks &amp; workshops at **[speaking.moficodes.dev](https://speaking.moficodes.dev)** and essays at **[blog.mofi.dev](https://blog.mofi.dev)**.
+You can browse the full archive of talks and workshops at [speaking.moficodes.dev](https://speaking.moficodes.dev) and read my posts at [blog.mofi.dev](https://blog.mofi.dev).
 
 </details>
 
 <details>
-<summary><b>🕯️ By the Hearth</b> — <em>Tabletop Worlds &amp; Storycraft</em></summary>
+<summary><b>By the hearth</b>, tabletop worlds and storycraft</summary>
 <br />
 
-Away from clusters and terminals, I love running and building for tabletop RPGs — especially **high-fantasy** settings steeped in **Gothic architecture**, ancient guilds, and early-civilization **brass &amp; clockwork** marvels. Developer Relations and Game Mastering share the same heart: set an evocative stage, make the rules clear, and let people pull off unforgettable feats.
+Away from clusters and terminals, I run campaigns and build utilities for tabletop RPGs. I gravitate toward high fantasy with Gothic architecture, ancient guilds, and early-civilization brass and clockwork. Developer Relations and Game Mastering rely on the same craft. Set a clear stage, explain the rules plainly, and let people pull off memorable feats.
 
 </details>
 
@@ -113,9 +113,9 @@ Away from clusters and terminals, I love running and building for tabletop RPGs 
   </picture>
 </div>
 
-### 🔮 The Daily Arcane Oracle
+### The daily arcane oracle
 
-Every day at dawn (UTC), a pure-Go GitHub Action rolls a `d20` against a 20-omen High-Fantasy × Cloud-Native encounter table in [`cmd/chronicle`](./cmd/chronicle) and engraves the result below:
+Every day at 13:00 UTC, a GitHub Action runs [`cmd/chronicle`](./cmd/chronicle) to roll a `d20` against a 20-omen encounter table and update the card below.
 
 <div align="center">
   <picture>
@@ -127,9 +127,9 @@ Every day at dawn (UTC), a pure-Go GitHub Action rolls a `d20` against a 20-omen
 
 <br />
 
-### 🐉 The Community Raid — World Boss
+### The community raid
 
-Lend your blade to the realm! Clicking the plaque below opens a pre-filled GitHub Issue; our Go chronicle bot rolls `1d20` (with **30 critical damage on a Nat 20**!), updates the boss health bar, and etches the **Champion** who lands the killing blow into the Hall of Slayers before summoning the next beast.
+Click the button below to open a pre-filled GitHub Issue. Our Go bot rolls `1d20` (with 30 critical damage on a 20), updates the health bar, records any champion who lands the killing blow in the Hall of Slayers, and summons the next beast.
 
 <div align="center">
   <picture>
@@ -144,33 +144,33 @@ Lend your blade to the realm! Clicking the plaque below opens a pre-filled GitHu
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-strike-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/btn-strike-light.svg" />
-      <img alt="Strike the Beast (Roll 1d20)" src="./assets/btn-strike-dark.svg" width="360" />
+      <img alt="Roll 1d20 to Strike the Beast" src="./assets/btn-strike-dark.svg" width="380" />
     </picture>
   </a>
 </div>
 
 <details>
-<summary><b>🏆 Hall of Slayers</b> — <em>Champions Who Landed the Killing Blow</em></summary>
+<summary><b>Hall of slayers</b>, champions who landed the killing blow</summary>
 <br />
 
 <!-- SLAYERS:START -->
-_The Hall of Slayers awaits its first Champion — strike the active beast above!_
+_The Hall of Slayers has no champions yet. Strike the active beast above._
 <!-- SLAYERS:END -->
 
 </details>
 
 <br />
 
-### 📖 The Wayfarer's Ledger
+### The wayfarer's ledger
 
-Passing through? Roll a `d20` to discover your omen upon entering the tavern and leave a short note for fellow travelers.
+Passing through? Roll a `d20` to claim your tavern omen and leave a short note for fellow travelers.
 
 <div align="center">
   <a href="https://github.com/moficodes/moficodes/issues/new?template=sign-ledger.yml&title=%5BLedger%5D+Roll+a+d20+%26+Sign+the+Ledger">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/btn-ledger-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/btn-ledger-light.svg" />
-      <img alt="Roll a d20 and Sign the Ledger" src="./assets/btn-ledger-dark.svg" width="360" />
+      <img alt="Roll a d20 and Sign the Ledger" src="./assets/btn-ledger-dark.svg" width="380" />
     </picture>
   </a>
 </div>
@@ -180,7 +180,7 @@ Passing through? Roll a `d20` to discover your omen upon entering the tavern and
 <!-- LEDGER:START -->
 | Adventurer | d20 | Fate | Tavern Note | Date |
 | :--- | :---: | :--- | :--- | :---: |
-| [@moficodes](https://github.com/moficodes) | `20` | Mythic Rollout | The hearth is lit and the astrolabe is aligned — welcome, traveler! | 2026-12-16 |
+| [@moficodes](https://github.com/moficodes) | `20` | Mythic rollout | The hearth is lit and the astrolabe is aligned. Welcome, traveler. | 2026-12-16 |
 <!-- LEDGER:END -->
 
 <div align="center">
@@ -189,5 +189,5 @@ Passing through? Roll a `d20` to discover your omen upon entering the tavern and
     <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
     <img alt="" src="./assets/divider-dark.svg" width="100%" />
   </picture>
-  <sub>Forged in pure <b>Go</b> · Zero external dependencies · Dual-theme SVG astrolabe &amp; living chronicle via <a href="./.github/workflows">GitHub Actions</a>.</sub>
+  <sub>Built in Go with zero external dependencies. Dual-theme SVGs and state updates run through <a href="./.github/workflows">GitHub Actions</a>.</sub>
 </div>

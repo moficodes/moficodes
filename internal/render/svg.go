@@ -88,8 +88,8 @@ func WriteAllSVGs(assetsDir string, s *state.State) error {
 			fmt.Sprintf("divider-%s.svg", th.Name):    RenderDivider(th),
 			fmt.Sprintf("oracle-%s.svg", th.Name):     RenderOracle(th, s.Oracle),
 			fmt.Sprintf("boss-%s.svg", th.Name):       RenderBoss(th, s.Raid),
-			fmt.Sprintf("btn-ledger-%s.svg", th.Name): RenderButton(th, "ROLL A D20 & SIGN THE LEDGER", false),
-			fmt.Sprintf("btn-strike-%s.svg", th.Name): RenderButton(th, "STRIKE THE BEAST (ROLL 1D20)", true),
+			fmt.Sprintf("btn-ledger-%s.svg", th.Name): RenderButton(th, "ROLL A D20 AND SIGN THE LEDGER", false),
+			fmt.Sprintf("btn-strike-%s.svg", th.Name): RenderButton(th, "ROLL 1D20 TO STRIKE THE BEAST", true),
 		}
 		for name, content := range files {
 			p := filepath.Join(assetsDir, name)
@@ -153,7 +153,7 @@ func RenderBanner(t Theme) string {
 	}
 
 	return fmt.Sprintf(`<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" width="900" height="280" role="img" aria-label="Mofi Rahman — Developer Relations Engineer at Google">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" width="900" height="280" role="img" aria-label="Mofi Rahman, Developer Relations Engineer at Google">
   <defs>
     <linearGradient id="bg-%s" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%%" stop-color="%s"/>
@@ -249,9 +249,9 @@ func RenderBanner(t Theme) string {
   <polygon points="286,134 291,140 286,146 281,140" fill="%s" opacity="0.85"/>
 
   <!-- Hero Typography -->
-  <text x="316" y="70" font-family="%s" font-size="11.5" letter-spacing="3.2" fill="%s" font-weight="bold">✦  CHRONICLES OF THE CLOUD-NATIVE REALM  ✦</text>
+  <text x="316" y="70" font-family="%s" font-size="11.5" letter-spacing="3.2" fill="%s" font-weight="bold">CHRONICLES OF THE CLOUD-NATIVE REALM</text>
   <text x="316" y="122" font-family="%s" font-size="44" letter-spacing="3" fill="%s" font-weight="bold">MOFI RAHMAN</text>
-  <text x="316" y="156" font-family="%s" font-size="16" fill="%s">Developer Relations Engineer @ Google  ·  Kubernetes &amp; Agent Substrate</text>
+  <text x="316" y="156" font-family="%s" font-size="15.5" fill="%s">Developer Relations Engineer at Google, Kubernetes and Agent Substrate</text>
 
   <!-- Ornamental Rule -->
   <line x1="316" y1="176" x2="564" y2="176" stroke="%s" stroke-width="1" opacity="0.65"/>
@@ -260,14 +260,14 @@ func RenderBanner(t Theme) string {
 
   <!-- Three Gilded Class / Domain Badges -->
   <g font-family="%s" font-size="11.5" font-weight="bold">
-    <rect x="316" y="198" width="136" height="32" rx="4" fill="%s" stroke="%s" stroke-width="1.1"/>
-    <text x="384" y="218" text-anchor="middle" fill="%s">◆ CRAFT: Go</text>
+    <rect x="316" y="198" width="110" height="32" rx="4" fill="%s" stroke="%s" stroke-width="1.1"/>
+    <text x="371" y="218" text-anchor="middle" fill="%s">GO</text>
 
-    <rect x="466" y="198" width="184" height="32" rx="4" fill="%s" stroke="%s" stroke-width="1.1"/>
-    <text x="558" y="218" text-anchor="middle" fill="%s">◆ REALM: Agentic K8s</text>
+    <rect x="440" y="198" width="206" height="32" rx="4" fill="%s" stroke="%s" stroke-width="1.1"/>
+    <text x="543" y="218" text-anchor="middle" fill="%s">AGENTIC KUBERNETES</text>
 
-    <rect x="664" y="198" width="182" height="32" rx="4" fill="%s" stroke="%s" stroke-width="1.1"/>
-    <text x="755" y="218" text-anchor="middle" fill="%s">◆ LORE: High-Fantasy</text>
+    <rect x="660" y="198" width="186" height="32" rx="4" fill="%s" stroke="%s" stroke-width="1.1"/>
+    <text x="753" y="218" text-anchor="middle" fill="%s">HIGH-FANTASY TTRPG</text>
   </g>
 </svg>
 `,
@@ -334,10 +334,10 @@ func RenderOracle(t Theme, o state.OracleState) string {
 	badgeText := "DAILY OMEN"
 	if o.Roll == 1 {
 		accent = t.CrimsonBright
-		badgeText = "DIRE PORTENT · NAT 1"
+		badgeText = "NATURAL 1"
 	} else if o.Roll == 20 {
 		accent = t.Teal
-		badgeText = "MYTHIC BOON · NAT 20"
+		badgeText = "NATURAL 20"
 	}
 
 	lines := wrapText(o.Narrative, 66, 3)
@@ -354,7 +354,7 @@ func RenderOracle(t Theme, o state.OracleState) string {
 	}
 
 	return fmt.Sprintf(`<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 195" width="900" height="195" role="img" aria-label="Daily Arcane Oracle: %s">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 195" width="900" height="195" role="img" aria-label="Daily Arcane Oracle, %s">
   <defs>
     <linearGradient id="oracle-bg-%s" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%%" stop-color="%s"/>
@@ -388,7 +388,7 @@ func RenderOracle(t Theme, o state.OracleState) string {
   </g>
 
   <!-- Right Omen Content -->
-  <text x="194" y="45" font-family="%s" font-size="11" letter-spacing="2" fill="%s" font-weight="bold">THE DAILY ARCANE ORACLE  ·  %s  ·  %s</text>
+  <text x="194" y="45" font-family="%s" font-size="11" letter-spacing="2" fill="%s" font-weight="bold">DAILY ARCANE ORACLE  |  %s  |  %s</text>
   <text x="194" y="76" font-family="%s" font-size="22" font-weight="bold" fill="%s">%s</text>
   %s
   <text x="194" y="%d" font-family="%s" font-size="13" font-style="italic" fill="%s">%s</text>
@@ -430,9 +430,9 @@ func RenderBoss(t Theme, r state.RaidState) string {
 	}
 	innerFillW := math.Max(0, fillW-4)
 
-	footer := "No strikes landed yet — click below to roll 1d20 and draw first blood!"
+	footer := "No strikes landed yet. Click below to roll 1d20 and draw first blood."
 	if r.LastStrike != nil && r.LastStrike.User != "" {
-		footer = fmt.Sprintf("Last Strike: @%s rolled %d (%d dmg) — %s",
+		footer = fmt.Sprintf("Last strike by @%s, rolled %d for %d damage. %s",
 			r.LastStrike.User, r.LastStrike.Roll, r.LastStrike.Damage, r.LastStrike.Summary)
 	}
 	footer = truncateRunes(footer, 88)
@@ -440,7 +440,7 @@ func RenderBoss(t Theme, r state.RaidState) string {
 	loreText := truncateRunes(r.BossLore, 88)
 
 	return fmt.Sprintf(`<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" role="img" aria-label="World Boss: %s (%d/%d HP)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" role="img" aria-label="World Boss %s, %d of %d HP">
   <defs>
     <linearGradient id="boss-bg-%s" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%%" stop-color="%s"/>
@@ -465,10 +465,10 @@ func RenderBoss(t Theme, r state.RaidState) string {
   </circle>
 
   <!-- Header Strip -->
-  <text x="44" y="46" font-family="%s" font-size="11.5" letter-spacing="2" fill="%s" font-weight="bold">RAID ENCOUNTER #%d  ·  %s</text>
+  <text x="44" y="46" font-family="%s" font-size="11.5" letter-spacing="2" fill="%s" font-weight="bold">RAID ENCOUNTER #%d  |  %s</text>
 
   <rect x="708" y="28" width="148" height="26" rx="4" fill="%s" stroke="%s" stroke-width="1"/>
-  <text x="782" y="45" text-anchor="middle" font-family="%s" font-size="11" font-weight="bold" fill="%s">BEASTS SLAIN: %d</text>
+  <text x="782" y="45" text-anchor="middle" font-family="%s" font-size="11" font-weight="bold" fill="%s">BEASTS SLAIN %d</text>
 
   <!-- Boss Name & Lore -->
   <text x="44" y="84" font-family="%s" font-size="27" font-weight="bold" fill="%s">%s</text>
@@ -506,7 +506,7 @@ func RenderBoss(t Theme, r state.RaidState) string {
 	)
 }
 
-// RenderButton renders a 380x50 ornate Gothic plaque action button.
+// RenderButton renders a 400x50 ornate Gothic plaque action button.
 func RenderButton(t Theme, label string, accentCrimson bool) string {
 	border := t.Gold
 	textFill := t.GoldBright
@@ -518,12 +518,12 @@ func RenderButton(t Theme, label string, accentCrimson bool) string {
 	}
 	escaped := html.EscapeString(label)
 	return fmt.Sprintf(`<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 50" width="380" height="50" role="img" aria-label="%s">
-  <rect x="2" y="2" width="376" height="46" rx="6" fill="%s" stroke="%s" stroke-width="1.6"/>
-  <rect x="6" y="6" width="368" height="38" rx="4" fill="none" stroke="%s" stroke-width="0.8" opacity="0.65"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 50" width="400" height="50" role="img" aria-label="%s">
+  <rect x="2" y="2" width="396" height="46" rx="6" fill="%s" stroke="%s" stroke-width="1.6"/>
+  <rect x="6" y="6" width="388" height="38" rx="4" fill="none" stroke="%s" stroke-width="0.8" opacity="0.65"/>
   <polygon points="18,25 23,20 28,25 23,30" fill="%s"/>
-  <polygon points="352,25 357,20 362,25 357,30" fill="%s"/>
-  <text x="190" y="29" text-anchor="middle" font-family="%s" font-size="12.5" letter-spacing="1.4" font-weight="bold" fill="%s">%s</text>
+  <polygon points="372,25 377,20 382,25 377,30" fill="%s"/>
+  <text x="200" y="29" text-anchor="middle" font-family="%s" font-size="11.5" letter-spacing="1.1" font-weight="bold" fill="%s">%s</text>
 </svg>
 `,
 		escaped, inner, border, t.GoldDim, t.GoldBright, t.GoldBright, monoFont, textFill, escaped,
@@ -570,5 +570,5 @@ func truncateRunes(s string, max int) string {
 	if len(r) <= max {
 		return s
 	}
-	return strings.TrimSpace(string(r[:max-1])) + "…"
+	return strings.TrimSpace(string(r[:max-3])) + "..."
 }
