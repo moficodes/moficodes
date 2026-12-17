@@ -1,10 +1,10 @@
 {
   "oracle": {
-    "date": "2026-12-16",
-    "roll": 13,
-    "title": "Respite of the in-place resize",
-    "narrative": "A strained pod took on extra memory mid-battle and never dropped an active connection.",
-    "effect": "In-place resizing spares the realm unnecessary restarts."
+    "date": "2026-12-17",
+    "roll": 16,
+    "title": "The warded guildhall's blessing",
+    "narrative": "Least-privilege tokens appeared only when needed and left zero secrets carved on container walls.",
+    "effect": "Short-lived credentials foil even the sharpest shadow."
   },
   "raid": {
     "encounter_number": 1,
