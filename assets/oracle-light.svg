@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 195" width="900" height="195" role="img" aria-label="Daily Arcane Oracle, The warded guildhall&#39;s blessing">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 195" width="900" height="195" role="img" aria-label="Daily Arcane Oracle, Triumph of the minimal Go binary">
   <defs>
     <linearGradient id="oracle-bg-light" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#FBF7EE"/>
@@ -29,12 +29,12 @@
     <line x1="-45" y1="26" x2="-30" y2="18" stroke="#C8B07B" stroke-width="1.1" opacity="0.7"/>
     <line x1="0" y1="52" x2="30" y2="18" stroke="#C8B07B" stroke-width="1" opacity="0.55"/>
     <line x1="0" y1="52" x2="-30" y2="18" stroke="#C8B07B" stroke-width="1" opacity="0.55"/>
-    <text x="0" y="9" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Palatino, serif" font-size="25" font-weight="bold" fill="#B88B32">16</text>
+    <text x="0" y="9" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Palatino, serif" font-size="25" font-weight="bold" fill="#B88B32">17</text>
   </g>
 
   <!-- Right Omen Content -->
-  <text x="194" y="45" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" letter-spacing="2" fill="#B88B32" font-weight="bold">DAILY ARCANE ORACLE  |  2026-12-17  |  DAILY OMEN</text>
-  <text x="194" y="76" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Palatino, serif" font-size="22" font-weight="bold" fill="#B88B32">The warded guildhall&#39;s blessing</text>
-  <text x="194" y="106" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Palatino, serif" font-size="14" fill="#231E1A">Least-privilege tokens appeared only when needed and left zero</text><text x="194" y="127" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Palatino, serif" font-size="14" fill="#231E1A">secrets carved on container walls.</text>
-  <text x="194" y="156" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Palatino, serif" font-size="13" font-style="italic" fill="#5B5144">Short-lived credentials foil even the sharpest shadow.</text>
+  <text x="194" y="45" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" letter-spacing="2" fill="#B88B32" font-weight="bold">DAILY ARCANE ORACLE  |  2026-12-18  |  DAILY OMEN</text>
+  <text x="194" y="76" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Palatino, serif" font-size="22" font-weight="bold" fill="#B88B32">Triumph of the minimal Go binary</text>
+  <text x="194" y="106" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Palatino, serif" font-size="14" fill="#231E1A">One static binary compiled in two seconds and rolled out cleanly</text><text x="194" y="127" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Palatino, serif" font-size="14" fill="#231E1A">to a hundred nodes.</text>
+  <text x="194" y="156" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Palatino, serif" font-size="13" font-style="italic" fill="#5B5144">Simple tools outlast clever abstractions.</text>
 </svg>
