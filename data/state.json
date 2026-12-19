@@ -1,10 +1,10 @@
 {
   "oracle": {
-    "date": "2026-12-18",
-    "roll": 17,
-    "title": "Triumph of the minimal Go binary",
-    "narrative": "One static binary compiled in two seconds and rolled out cleanly to a hundred nodes.",
-    "effect": "Simple tools outlast clever abstractions."
+    "date": "2026-12-19",
+    "roll": 1,
+    "title": "The cursed indentation of abyssal YAML",
+    "narrative": "One wandering tab broke the manifest at midnight and sent three deployments into CrashLoopBackOff.",
+    "effect": "Check your spacing twice before you run kubectl apply."
   },
   "raid": {
     "encounter_number": 1,
