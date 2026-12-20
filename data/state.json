@@ -1,6 +1,6 @@
 {
   "oracle": {
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "roll": 1,
     "title": "The cursed indentation of abyssal YAML",
     "narrative": "One wandering tab broke the manifest at midnight and sent three deployments into CrashLoopBackOff.",

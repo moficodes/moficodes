@@ -33,7 +33,7 @@
   </g>
 
   <!-- Right Omen Content -->
-  <text x="194" y="45" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" letter-spacing="2" fill="#B3394A" font-weight="bold">DAILY ARCANE ORACLE  |  2026-12-19  |  NATURAL 1</text>
+  <text x="194" y="45" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" letter-spacing="2" fill="#B3394A" font-weight="bold">DAILY ARCANE ORACLE  |  2026-12-20  |  NATURAL 1</text>
   <text x="194" y="76" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Palatino, serif" font-size="22" font-weight="bold" fill="#B88B32">The cursed indentation of abyssal YAML</text>
   <text x="194" y="106" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Palatino, serif" font-size="14" fill="#231E1A">One wandering tab broke the manifest at midnight and sent three</text><text x="194" y="127" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Palatino, serif" font-size="14" fill="#231E1A">deployments into CrashLoopBackOff.</text>
   <text x="194" y="156" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Palatino, serif" font-size="13" font-style="italic" fill="#5B5144">Check your spacing twice before you run kubectl apply.</text>
