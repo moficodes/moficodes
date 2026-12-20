@@ -12,16 +12,19 @@
     "boss_name": "The OOMKill Hydra",
     "boss_title": "Scourge of unbounded heaps",
     "boss_lore": "Cut down one memory-leaking container and two more wake in CrashLoopBackOff.",
-    "current_hp": 84,
+    "current_hp": 77,
     "max_hp": 100,
     "total_defeated": 0,
     "last_strike": {
       "user": "moficodes",
-      "roll": 16,
-      "damage": 16,
+      "roll": 7,
+      "damage": 7,
       "crit": false,
-      "summary": "Opened the raid with a Go goroutine volley.",
-      "date": "2026-12-16"
+      "summary": "Solid hit for 7 damage.",
+      "date": "2026-12-20"
+    },
+    "recent_strikes": {
+      "moficodes": "2026-12-20T07:45:23Z"
     },
     "slayers": []
   },

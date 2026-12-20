@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" role="img" aria-label="World Boss The OOMKill Hydra, 84 of 100 HP">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="900" height="220" role="img" aria-label="World Boss The OOMKill Hydra, 77 of 100 HP">
   <defs>
     <linearGradient id="boss-bg-dark" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#13111C"/>
@@ -35,13 +35,13 @@
 
   <!-- Beveled Health Bar -->
   <rect x="44" y="128" width="812" height="28" rx="5" fill="#0A0810" stroke="#D4AF37" stroke-width="1.5"/>
-  <rect x="46" y="130" width="678.08" height="24" rx="4" fill="url(#hp-fill-dark)"/>
-  <rect x="46" y="131" width="678.08" height="7" rx="2" fill="#FFFFFF" opacity="0.14"/>
+  <rect x="46" y="130" width="621.24" height="24" rx="4" fill="url(#hp-fill-dark)"/>
+  <rect x="46" y="131" width="621.24" height="7" rx="2" fill="#FFFFFF" opacity="0.14"/>
   <!-- Studs -->
   <polygon points="44,142 38,136 38,148" fill="#D4AF37"/>
   <polygon points="856,142 862,136 862,148" fill="#D4AF37"/>
-  <text x="450" y="147" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13.5" font-weight="bold" fill="#FFFFFF" stroke="#000000" stroke-width="0.4" paint-order="stroke">84 / 100 HP</text>
+  <text x="450" y="147" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13.5" font-weight="bold" fill="#FFFFFF" stroke="#000000" stroke-width="0.4" paint-order="stroke">77 / 100 HP</text>
 
   <!-- Last Strike Footer -->
-  <text x="44" y="186" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#B5AA95">Last strike by @moficodes, rolled 16 for 16 damage. Opened the raid with a Go gorouti...</text>
+  <text x="44" y="186" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#B5AA95">Last strike by @moficodes, rolled 7 for 7 damage. Solid hit for 7 damage.</text>
 </svg>
