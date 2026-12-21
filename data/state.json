@@ -1,10 +1,10 @@
 {
   "oracle": {
-    "date": "2026-12-20",
-    "roll": 1,
-    "title": "The cursed indentation of abyssal YAML",
-    "narrative": "One wandering tab broke the manifest at midnight and sent three deployments into CrashLoopBackOff.",
-    "effect": "Check your spacing twice before you run kubectl apply."
+    "date": "2026-12-21",
+    "roll": 2,
+    "title": "Toll of the forgotten readiness probe",
+    "narrative": "The citadel gates opened before the wardens woke, and pilgrims poured into an empty courtyard.",
+    "effect": "Give every new container time to warm up before taking traffic."
   },
   "raid": {
     "encounter_number": 1,
