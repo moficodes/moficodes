@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 195" width="900" height="195" role="img" aria-label="Daily Arcane Oracle, Toll of the forgotten readiness probe">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 195" width="900" height="195" role="img" aria-label="Daily Arcane Oracle, Mists of the cold-start marsh">
   <defs>
     <linearGradient id="oracle-bg-dark" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#13111C"/>
@@ -29,12 +29,12 @@
     <line x1="-45" y1="26" x2="-30" y2="18" stroke="#7A6427" stroke-width="1.1" opacity="0.7"/>
     <line x1="0" y1="52" x2="30" y2="18" stroke="#7A6427" stroke-width="1" opacity="0.55"/>
     <line x1="0" y1="52" x2="-30" y2="18" stroke="#7A6427" stroke-width="1" opacity="0.55"/>
-    <text x="0" y="9" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Palatino, serif" font-size="25" font-weight="bold" fill="#F2D272">2</text>
+    <text x="0" y="9" text-anchor="middle" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Palatino, serif" font-size="25" font-weight="bold" fill="#F2D272">6</text>
   </g>
 
   <!-- Right Omen Content -->
-  <text x="194" y="45" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" letter-spacing="2" fill="#F2D272" font-weight="bold">DAILY ARCANE ORACLE  |  2026-12-21  |  DAILY OMEN</text>
-  <text x="194" y="76" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Palatino, serif" font-size="22" font-weight="bold" fill="#F2D272">Toll of the forgotten readiness probe</text>
-  <text x="194" y="106" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Palatino, serif" font-size="14" fill="#F0E8D5">The citadel gates opened before the wardens woke, and pilgrims</text><text x="194" y="127" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Palatino, serif" font-size="14" fill="#F0E8D5">poured into an empty courtyard.</text>
-  <text x="194" y="156" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Palatino, serif" font-size="13" font-style="italic" fill="#B5AA95">Give every new container time to warm up before taking traffic.</text>
+  <text x="194" y="45" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" letter-spacing="2" fill="#F2D272" font-weight="bold">DAILY ARCANE ORACLE  |  2026-12-22  |  DAILY OMEN</text>
+  <text x="194" y="76" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Palatino, serif" font-size="22" font-weight="bold" fill="#F2D272">Mists of the cold-start marsh</text>
+  <text x="194" y="106" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Palatino, serif" font-size="14" fill="#F0E8D5">A heavy container galleon crawled through image pulls while</text><text x="194" y="127" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Palatino, serif" font-size="14" fill="#F0E8D5">travelers waited at the pier.</text>
+  <text x="194" y="156" font-family="Georgia, 'Palatino Linotype', 'Book Antiqua', Palatino, serif" font-size="13" font-style="italic" fill="#B5AA95">Keep your base images small and your warm pools ready.</text>
 </svg>

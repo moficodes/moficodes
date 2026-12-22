@@ -1,10 +1,10 @@
 {
   "oracle": {
-    "date": "2026-12-21",
-    "roll": 2,
-    "title": "Toll of the forgotten readiness probe",
-    "narrative": "The citadel gates opened before the wardens woke, and pilgrims poured into an empty courtyard.",
-    "effect": "Give every new container time to warm up before taking traffic."
+    "date": "2026-12-22",
+    "roll": 6,
+    "title": "Mists of the cold-start marsh",
+    "narrative": "A heavy container galleon crawled through image pulls while travelers waited at the pier.",
+    "effect": "Keep your base images small and your warm pools ready."
   },
   "raid": {
     "encounter_number": 1,
