@@ -1,10 +1,10 @@
 {
   "oracle": {
-    "date": "2026-12-22",
-    "roll": 6,
-    "title": "Mists of the cold-start marsh",
-    "narrative": "A heavy container galleon crawled through image pulls while travelers waited at the pier.",
-    "effect": "Keep your base images small and your warm pools ready."
+    "date": "2026-12-23",
+    "roll": 7,
+    "title": "Skepticism of the Etcd sentinel",
+    "narrative": "The quorum elders paused mid-council after a sudden disk write spike shook the stone foundation.",
+    "effect": "Guard the control plane's disk speed like a relic."
   },
   "raid": {
     "encounter_number": 1,
