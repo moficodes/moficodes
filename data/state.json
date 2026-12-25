@@ -1,10 +1,10 @@
 {
   "oracle": {
-    "date": "2026-12-24",
-    "roll": 7,
-    "title": "Skepticism of the Etcd sentinel",
-    "narrative": "The quorum elders paused mid-council after a sudden disk write spike shook the stone foundation.",
-    "effect": "Guard the control plane's disk speed like a relic."
+    "date": "2026-12-25",
+    "roll": 19,
+    "title": "Oration at the high citadel",
+    "narrative": "A live Kubernetes and AI demo ran onstage without a single hiccup while the conference Wi-Fi held steady.",
+    "effect": "Rehearsed backups ward off stage gremlins."
   },
   "raid": {
     "encounter_number": 1,
