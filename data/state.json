@@ -1,10 +1,10 @@
 {
   "oracle": {
-    "date": "2026-12-25",
-    "roll": 19,
-    "title": "Oration at the high citadel",
-    "narrative": "A live Kubernetes and AI demo ran onstage without a single hiccup while the conference Wi-Fi held steady.",
-    "effect": "Rehearsed backups ward off stage gremlins."
+    "date": "2026-12-26",
+    "roll": 6,
+    "title": "Mists of the cold-start marsh",
+    "narrative": "A heavy container galleon crawled through image pulls while travelers waited at the pier.",
+    "effect": "Keep your base images small and your warm pools ready."
   },
   "raid": {
     "encounter_number": 1,
